@@ -1,13 +1,11 @@
 {
-  "generated_at": "2026-12-02 13:44",
-  "api_count": 51,
+  "generated_at": "2026-12-02 13:58",
+  "api_count": 73,
   "pages_ok": [
-    "index.html (556KB)",
-    "analytics.html (503KB)",
-    "audience.html (489KB)",
-    "daily.html (511KB)",
-    "performance.html (497KB)",
-    "profit.html (506KB)"
+    "index.html (156KB)",
+    "daily.html (169KB)",
+    "performance.html (155KB)",
+    "profit.html (164KB)"
   ],
   "pages_fail": []
 }
